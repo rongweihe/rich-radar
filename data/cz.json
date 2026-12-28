@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "cz_binance",
-  "generated_at": "2026-12-28T02:42:02.385417+00:00",
+  "generated_at": "2026-12-28T10:24:59.242831+00:00",
   "last_success_at": null,
   "status": "unconfigured",
   "rule_version": "cz-rules-v1",
@@ -16,5 +16,5 @@
     }
   },
   "posts": [],
-  "snapshot_id": "fb197503e1d4c863c294"
+  "snapshot_id": "04110a598e3cebf7929d"
 }
